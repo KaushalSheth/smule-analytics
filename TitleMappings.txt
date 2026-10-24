@@ -156,6 +156,7 @@ Aaj Mausam Bada|Aaj Mousam Baiman Hain Bada
 Aaj Mausam Bada|Aaj Mausam Bada Beimaan Hai
 Aaj Mausam Bada|आज मौसम बड़ा बेईमान है बड़ा बेईमान है आज
 Aaj Mausam Bada|Aaya Mausamdσʂ†Ï Ka Aya Mpk
+Aaj Mausam Bada|Aaj Mausam Bada Navga
 Aaj Phir Jeene Ki Tamanna Hai|Aaj Phir Jeene Ki Tamanna Hai
 Aaj Phir Tumpe Pyaar Aaya Hai|Aaj Phir Tumpe Pyar Aya Hai
 Aaj Phir Tumpe Pyaar Aaya Hai|Aaj Phir Tumpe Pyar Aaya Hai
@@ -384,6 +385,7 @@ Aap Ka Aana|Aap Ka Aana Kurukshetra [Jkk}
 Aap Ka Aana|Aap Ka Aana
 Aap Ka Aana|Aa𝐏 Ka Aa𝐍a
 Aap Ka Chehra Masha Allah|Aapka Chehra Masha Allah
+Aap Ka Dil Hamaare Paas Hai|Aapka Dil Hamaare Paas Hai
 Aap Ke Haseen Rukh|Aapke Haseen Rukh
 Aap Ke Haseen Rukh|Aapke Haseen Rukh Pe
 Aap Ke Haseen Rukh|आपके हसीन रुख़ पे आज नया नूर है
@@ -469,6 +471,7 @@ Aati Kya Khandala|Aati Kya Khandala Aye Kya Bolti Tu
 Aati Kya Khandala|0508 Aati Kya Khandala
 Aati Kya Khandala|Aati Kya Khandala Aati Kya Khandala
 Aati Rahengi Bahaarein|Aati Rahengi Bahaarein
+Aati Rahengi Bahaarein|Aati Rahengi Baharen
 Aawaara Bhanware|Aawara Bhawre
 Aawaara Bhanware|Awaara Bhanwara
 Aawaara Bhanware|Awaara Bhanware
@@ -531,6 +534,7 @@ Aayega Aane Wala|आएगा, आएगा, आएगा आने वाला
 Aayega Aane Wala|Aayega Aayega Aanewala
 Aayega Aane Wala|Aayega Aeyega Ayega Anewala
 Ab Chaahe Ma Roothe Ya Baba|Ab Chahe Maa Roothe Ya Baba
+Ab Hai Neend Kise Ab Chain Kahan|Ab Hai Neend Kise Ab Chain Kahan
 Ab Ke Saawan Mein Jee Dare|Ab Ke Sawan Mein Jee Dare
 Ab Ke Saawan Mein Jee Dare|Ab Ke Sawan Abke Sawan
 Ab Ke Saawan Mein Jee Dare|Abke Sawan Ab Ke Sawan
@@ -645,6 +649,7 @@ Ae Dil Hai Mushkil|~ Aedil Hai Mushkil
 Ae Dil Hai Mushkil|Ae Dil Hai Mushkil Female
 Ae Dil Hai Mushkil|Ae Dil Hai Mushkil Jeena Ye Hai Bombay Meri
 Ae Dil Hai Mushkil|Aye Dil Hai Mushkil
+Ae Dil Hai Mushkil|Ae Dil Hai Mushkil Instrumental
 Ae Dil Laya Hai Bahaar|Ae Dil Laya Hai Bahaar
 Ae Dil Laya Hai Bahaar|Ae Dil Laya Hai, Kya Kehna
 Ae Dil Laya Hai Bahaar|Aye Dil Laya Hai Bahaar Kya Kehna
@@ -667,6 +672,7 @@ Ae Jaate Huye Lamhon|Ae Jaate Huye Lamhon
 Ae Jaate Huye Lamhon|Jaate Hue Lamhon Border 2
 Ae Jaate Huye Lamhon|Aye Jate Hue Lamho
 Ae Jaate Huye Lamhon|Jaate Huye Lamhon
+Ae Jaate Huye Lamhon|Jaate Hue Lamhon Border
 Ae Kaash Ke Hum Hosh Mein Ab|Aye Kash Ke Hum Hosh Mein Ab
 Ae Kaash Ke Hum Hosh Mein Ab|Aye Kash Ke
 Ae Mere Dil Kahin Aur Chal|Aye Mere Dil Kahin Aur Chal
@@ -709,6 +715,7 @@ Ae Nazneen Suno Na|Aye Nazneen Suno Na, , Dil Hi Dil Mein
 Ae Phoolon Ki Rani|Ae Phoolon Ki Rani
 Ae Phoolon Ki Rani|Aye Phoolon Ki Rani
 Ae Phoolon Ki Rani|Ae Phoolon Ki Raani
+Ae Phoolon Ki Rani|Ae Phoolon Ki
 Ae Sanam Jisne Tujhe Chaand|Aye Sanam Jisne Tujhe Chand Si Soorat
 Ae Watan Tere Liye|Aye Watan Tere Liye
 Ae Watan Tere Liye|Hil Diya Haiayewatantereliye Karma
@@ -727,7 +734,7 @@ Ae Zindagi Gale Laga Le|Ay Zindagi Gale Laga Le
 Ae Zindagi Gale Laga Le|Ae Zindagi Gale Aye Zindagi
 Ae Zindagi Gale Laga Le|Aye Zindagi Gale
 Ae Zindagi Gale Laga Le|Aye Zindagi Gale Lagaa Le I
-Aesis Membership Audition|Aesis Membership Audition
+Aesis Membrship Audition|Aesis Membership Audition
 Afreen Afreen|Afreen Afreen Coke Studio
 Afsaana Likh Rahi Hoon|Afsana Likh Rahi Hoon
 Agar Main Kahoon|Agar Main Kahoon
@@ -826,6 +833,7 @@ Aji Roothkar| Aji Rooth Kar Ab
 Aji Roothkar|Aji Rothkar Ab Aaarzo1965
 Aji Roothkar|0240 Aji Rooth Kar Ab (Lower Pitch
 Aji Roothkar|Aji Roothkar Aji Ruthkar Ab Navga
+Aji Roothkar|Aji Roothkar Ab Kahaan
 Ajnabi Mujhko Itna Bata|Ajnabi Mujhko Itna Bata
 Ajnabi Mujhko Itna Bata|Ajnabi Mujhko Itna Bata Song
 Ajnabi Tum Jaane Pehchane|Ajnabi Tum Jaane Pehchane
@@ -935,6 +943,7 @@ Are Re Are Ye Kya Hua|Are Re Are Yeh Kya Hua
 Are Re Are Ye Kya Hua|Are Re Are Ye Kya Hua Isc_Arief86
 Are Re Are Ye Kya Hua|Are Re Are Ye Kya Hua Song
 Are Re Are Ye Kya Hua|Are Re Arre Ye Kya Huadtph
+Are Yaar Meri Tum Bhi Ho|Are Yaar Meri Tum Bhi Ho Gajab Ghunghat
 Ari Chhod De Patang|Ari Chodd De Patang Meri Chodd Denagin 1954
 Asha Bhosle Medley|Asha Bhosle Ke Hit Hindi Gaane Medley
 Asha Ji Songs Medley|Asha Ji Songs Medley
@@ -1234,6 +1243,7 @@ Bol Na Halke Halke|Bol Na Halke Jhoom Barabar Jhoom
 Bol Na Halke Halke|Bolna Halke Halke
 Bol Na Halke Halke|बोल ना हल्के हल्के
 Bol Na Halke Halke|Bol Na Halke
+Bol Na Halke Halke|Bol Na Halke Jhoom Barabar Jhoom %
 Bole Chudiyan|Bole Chudiy
 Bole Chudiyan|Bole Chudiyan
 Bole Chudiyan|Bole Chudiyan Bole Kangna
@@ -1520,6 +1530,7 @@ Chhalkaaye Jaam|Chalkaye Jaam Ayye Apki
 Chhalkaaye Jaam|Chalka Yeh Jaam Aaiye Aapki
 Chhalkaaye Jaam|Chhalkaye Jaam Mohammed
 Chhalkaaye Jaam|Chalkaaye Jaam ,Aaiye Aapki Aankho
+Chhalkaaye Jaam|Chalkaye
 Chhalke Teri Aankhon Se|Chalke Teri Ankho Se
 Chhamak Chhallo Chhel Chhabeli|Chamak Challo Chel Chabeli
 Chhamma Chhamma|Chamma Chamma
@@ -1828,6 +1839,8 @@ Dekha Hai Pehli Baar|Navgadigital Dekha Hain Pehli Baar
 Dekha Hai Pehli Baar|L Dekhahaipehlibaar
 Dekha Hai Pehli Baar|0806 Dekha Hai Pehli Baar
 Dekha Hai Pehli Baar|Dekha Hai Pehli Bar Sajan Ki Ankhon Mein Pyar
+Dekha Hai Pehli Baar|Dekha Hai Pahali Baar
+Dekha Hai Pehli Baar|Dekha Hai Pahli Baar Last Part
 Dekha Hai Teri Aankhon Ko|Dekha Hai Teri Aankhon Ko Aryans
 Dekha Hai Teri Aankhon Mein|Dekha Hai Teri Aankhon Mein
 Dekha Hazaro Dafaa|Dekha Hazaro Dafa
@@ -1857,6 +1870,7 @@ Dekho Dekho Jaanam Hum|Dekho Dekho Jaanam Hum ~ Song
 Dekho Dekho Jaanam Hum|Dekho Dekho Janam Hum
 Dekho Dekho Jaanam Hum|Dekho Dekho Janam Hindi
 Dekho Dekho Jaanam Hum|Dekho Dekho Jaanam Hum Song
+Dekho Dekho Jaanam Hum|Dekho Dekho Janam Ham
 Dekho Kasam Se|Dekho Kasam Se Kasam Se
 Dekho Kasam Se|Dekho Kasam Se Kehete Hain Tum Se
 Dekho Kasam Se|1856 Dekho Kasam Se
@@ -2125,6 +2139,7 @@ Dil Mein Ho Tum|Dil Mein Ho Tum Aankhon Mein Tum
 Dil Mein Ho Tum|Dil Mein Ho Tum Aankhon
 Dil Mein Ho Tum|Dil Me Ho Tumcheat Indiaarmaan M
 Dil Mein Ho Tum|Dil Mein Ho Tum Aankho Mein Tum
+Dil Mein Ho Tum|Dil Me Ho Tum
 Dil Mein Jaagi Dhadkan Aise|Dil Mein Jaagi Dhadkan Aise
 Dil Mein Jo Baat Hai|Dil Mein Jo Baat Hai Keh
 Dil Mein Jo Baat Hai|Dil Mein Jo Baat
@@ -3273,6 +3288,7 @@ Jaane Kaha Gaye Woh Din|Jaane Kahan Gaye Woin
 Jaane Kaha Gaye Woh Din|0224 Jaane Kahan Gaye Woh
 Jaane Kaha Gaye Woh Din|Jane Kahan Gaye Woh Jane Kahan Gaye Wo
 Jaane Kaha Gaye Woh Din|Jaane Kaha Gaye Wo Din Fanclub 2025
+Jaane Kaha Gaye Woh Din|Jane Kahan Gaye
 Jaane Kaha Mera Jigar Gaya Ji|Jaane Kaha Mera Jigar
 Jaane Kaha Mera Jigar Gaya Ji|Jaane Kaha Mera Jigar Gaya Ji
 Jaane Kaha Mera Jigar Gaya Ji|Jaane Kahan Mera Jigar Gaya Ji
@@ -3685,6 +3701,7 @@ Kaanchi Re Kaanchi|Kanchi Re Kanchi Re St
 Kaanchi Re Kaanchi|Kaanchi Re Kaanchi Re
 Kaanchi Re Kaanchi|Kanchi Re Kanchi Rest
 Kaanchi Re Kaanchi|Kaanchi 20 Orig Kishore Scale
+Kaanchi Re Kaanchi|Kanchi Re Kanchirekanchire Re
 Kaate Nahi Kat Te|Kate Nahi Kat Te
 Kaate Nahi Kat Te|Kaate Nahi Katte
 Kab Ke Bichde Hue Aaj|Kabke Bichde Hue Aaj
@@ -3767,6 +3784,7 @@ Kahaan Se Aaye Badra|Kahan Se Aaye Badra
 Kahaan Tak Ye Man Ko|Kahan Tak Ye Man Ko
 Kahaan Tak Ye Man Ko|Kahan Tak
 Kahaan Tak Ye Man Ko|Kahan Tak Yeh Man Ko Andhere Hindi Lyrics
+Kahaan Tak Ye Man Ko|Kahan Tak Ye Mann Ko Andhere Chalenge
 Kahaani Suno 20|Kahani Suno 20 Clean
 Kahin Bekhayal Hokar|Kahin Bekhayal Hokar
 Kahin Bekhayal Hokar|Kahin Bekhayal Hokar Rits
@@ -3828,6 +3846,7 @@ Kaise Mizaj Aapke Hai|Kaise Mizaz Aapke Hain Farmaiye
 Kaise Mujhe|Kaise Mujhe Female
 Kaisi Hai Ye Rut|Kaisi Hai Ye Rutdilchahtahai
 Kaisi Lag Rahi Hoon Main|Kaisi Lag Rahi Hoon Main
+Kaisi Lag Rahi Hoon Main|Kaisi Lag Rahi Hoon Main: Jhutha Sach
 Kaisi Paheli Zindagani|Kaisi Paheli Zindagani
 Kaisi Paheli Zindagani|Kaisi Paheli Zindagani Parineeta
 Kaisi Paheli Zindagani|Kaise Paheli Zindagani
@@ -4057,6 +4076,7 @@ Khwaab Ho Tum Ya Koi Haqeeqat|Khwaab Ho Tum Ya Koi Haqiqat Kaun Ho
 Kis Liye Maine Pyaar Kiya|Kis Liye Meine Pyar Kiya
 Kis Liye Maine Pyaar Kiya|Kis Liye Maine Pyar Kiya
 Kis Liye Maine Pyaar Kiya|Kisliye Maine Pyaar Kiya
+Kishore Kumar Medley|Kishore Kumar Medley
 Kishore Kumar Medley 15 Songs|Medley Of 15 Songs In One
 Kishore Kumar Medley 15 Songs|Medley 15 Songs
 Kishore Kumar Soulful Medley|Soulful Medley
@@ -4223,6 +4243,7 @@ Kuch Na Kaho|Kuch Na Kaho Kuchnakaho
 Kuch Na Kaho|Kuchnakaho1942Alovestory
 Kuch Na Kaho|Kuch Na Kaho Kuch Naa Kaho
 Kuch Na Kaho|Kuch Naa Kaho
+Kuch Na Kaho|Kuch Naa Kaho %
 Kuch To Hai|Kuch To Hai
 Kuch To Hua Hai|Kuch To Hua Hai
 Kuch To Hua Hai|Kuchh To Hua
@@ -4544,6 +4565,7 @@ Main Pyaar Ka Raahi Hoon|Mai Pyar Ka Rahi Hun
 Main Pyaar Ka Raahi Hoon|Main Pyaar Ka Rahi Hoon
 Main Pyaar Ka Raahi Hoon|Main Pyar Ka Rahi Hun
 Main Pyaasa Tum Saawan|Mein Pyasa Tum Sawan
+Main Pyaasa Tum Saawan|Main Pyaasa Tum Saawan : Faraar
 Main Rahoon Ya Na Rahoon|Main Rahoon Ya Na Rahoon
 Main Rahoon Ya Na Rahoon|Main Rahoon Yana Rahoon
 Main Rahoon Ya Na Rahoon|Main Rahoonya Na Rahoon
@@ -4644,6 +4666,7 @@ Maine Tere Liye|Maine Tere Liye Hi
 Maine Tere Liye|Maine Tere Liye Hi Saat Rang Anand
 Maine Tere Liye|Maine Tere Liye Hi Saat Rang Ke Sapne Chune
 Maine Tere Liye|Maine Tere Liye Hee
+Maine Tujhko Dekha|Maine Tujhko Dekha
 Mainu Vida Karo|Mainu Vida Karo
 Maiyya Yashoda|Maiyya Yashoda
 Maiyya Yashoda|Maiya Yashoda
@@ -4697,6 +4720,7 @@ Medley Of Amitabh Bachhan Songs|Medley Of Amitabh Bachhan Songs
 Medley Songs|Medley Shahruk Khan
 Medley Songs|Medley Old S
 Medley Songs|Medley Songs
+Medley Songs Kishore Asha|Medley Songs Kishore Asha
 Medley Of 5 Songs|Medley Of 5 Songs
 Medley Of 6 Legends|0071 Medley Of 6 Legends
 Medley Of Aashiqui|Medley Of Aashiqui 1990
@@ -5535,6 +5559,7 @@ Pehla Nasha|Pehla Nasha Pehla Khummar
 Pehla Nasha|Pehla Nasha Pehla
 Pehla Nasha|Pehlanashapehlakhumar
 Pehla Nasha|Pehla Nasha New
+Pehla Nasha|Pehla Nasha Pehlanashapehlakhumar
 Pehla Nasha X Gazab Ka Din Mashup|Pehla Nasha X Gazab Ka Din Amir Khan Mashup
 Pehla Nasha X Gazab Ka Din Mashup|Pehla Nashagazab Ka Hai Din2 Songs
 Pehla Nasha X Gazab Ka Din Mashup|Pehla Nasha Gazab Ka Hai Din
@@ -5907,6 +5932,7 @@ Rangeela Re Yayi Ye|Rangeela Re
 Rehte Hain Hum Khoye Khoye|Rehte Hain Hum Khoye Khoye Gumsum
 Resham Ki Dori|Resham Ki Dori
 Retro Romantic Medley|Retro Romantic Medley
+RHTDM Love Mashup|Lovemashup Sid Guldekar
 Right Here Waiting|Right Here Waiting 　　　　　　　　　　　　　　　　　　 Waiting
 Right Here Waiting|Right Here Waiting
 Right Here Waiting|Right Here Waiting > Piano
@@ -6174,6 +6200,7 @@ Salaame Ishq Meri Jaan|Salame
 Salaame Ishq Meri Jaan|Salaame Is Meri Jan
 Salaame Ishq Meri Jaan|Salam
 Salaame Ishq Meri Jaan|Salaame Is Meri Jaan1486
+Salaame Ishq Meri Jaan|Salaameis Meri Jaan
 Sama Hai Suhana Suhana|Sama Hai Suhana Suhana
 Sama Hai Suhana Suhana|Sama Hai Suhana
 Sama Hai Suhana Suhana|Shama Hai Suhana Suhana
@@ -6347,6 +6374,7 @@ Sochenge Tumhe Pyaar|Sochenge Tumhein Pyaartime
 Sochenge Tumhe Pyaar|Sochenge Tumhe Pyar Karen
 Socho Ke Jheelon Ka|Socho Ke Jheelon Ka
 Socho Ke Jheelon Ka|Socho Ke Jheelon Ka Shehar Ho Mission Kashmir
+Socho Ke Jheelon Ka|Socho Ki Jheelon Ka Sehar Ho
 Soja Mere Chanda|Soja Mere Chanda
 Soja Mere Chanda|Lori Of Death
 Solah Baras Ki Baali Umar|Solah Baras Ki Baali Umar Ek Duje Ke Liye
@@ -6396,6 +6424,7 @@ Sun Mere Humsafar|Sun Mere Humsafar
 Sun Mere Humsafar|Humsafar Female With Male Intro
 Sun Mere Humsafar|Sun Mere
 Sun Mere Humsafar|Sun Mere HᑘᘻSaᖴAr
+Sun Mere Humsafar|Sun Mere Hamsafar
 Sun Raha Hai|Sun Raha Hai
 Sun Raha Hai|Sun Raha Hai Female
 Sun Raha Hai|Sun Raha Hai Raha
@@ -6566,6 +6595,7 @@ Tera Mujhse Hai|Tera Mujhse Hai Pehle Ka Naata Koi
 Tera Mujhse Hai|Tera Mujse Hai
 Tera Mujhse Hai|Tera Mujse Hai Pehle
 Tera Mujhse Hai|Tera Mujhse
+Tera Mujhse Hai|Tera Mujhse Hai Pahele
 Tera Naam Liya Tujhe Yaad Kiya|Tera Naam Liya ,Tujhe Yaad Kiya
 Tera Naam Liya Tujhe Yaad Kiya|Tera Naam Liya
 Tera Phoolon Jaisa Rang|Tera Phoolon Jaisa Rang
@@ -7368,6 +7398,7 @@ Tumse Milna Baat Karna|Tumse Milna Baat Karna
 Tumse Milna Baat Karna|Tumse Milna
 Tumse Milna Baat Karna|Tumse Milna Baathe Karna
 Tumse Milna Baat Karna|Tumse Milna Baate Karnatumsemilna
+Tumse Milna Baat Karna|Tumse Milna Baatein Karna
 Tumse Milne Ki Tamanna Hai|Tumse Milne Ki Tamanna Hai
 Tumse Milne Ki Tamanna Hai|Tumsemilne Ki Tamanna Hai Tumse
 Tumse Milne Ki Tamanna Hai|Tumse Milne Ki
@@ -7877,6 +7908,7 @@ Yeh Raat Yeh Chandni Phir Kahan|Yeh Raat Yeh Chandani Phir Kahaan
 Yeh Raat Yeh Chandni Phir Kahan|Ye Raat Ye Chaandni Phir
 Yeh Raat Yeh Chandni Phir Kahan|Yeh Raat Yeh Chandni Phir Kaha :By Mdtyagi
 Yeh Raat Yeh Chandni Phir Kahan|Yeh Raat Yeh Chandni Mtv Unwind
+Yeh Raat Yeh Chandni Phir Kahan|Yeh Raat Yeh Chandni Phir Kahan Ii Recreated
 Yeh Raatein Yeh Mausam|Ye Raatein Ye Mausam
 Yeh Raatein Yeh Mausam|Ye Raatein Ye Mausam
 Yeh Raatein Yeh Mausam|Ye Ratein Ye Mausam
@@ -7974,6 +8006,7 @@ Yunhi Tum Mujhse Baat|Yun Hi Tum Mujhse
 Yunhi Tum Mujhse Baat|Yunhi Tum Mujhse
 Yunhi Tum Mujhse Baat|Yunhi Tum Mujhse Yun Hi
 Yunhi Tum Mujhse Baat|Yunhi Tum Mujhse Baat Karti Ho
+Yunhi Tum Mujhse Baat|Yuhi Tum Mujh Se Baat Karti Ho
 Zalima|Zaalima
 Zalima|Zalima
 Zalima|Zalimaa
