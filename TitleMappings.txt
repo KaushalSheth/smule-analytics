@@ -206,6 +206,7 @@ Aaja Re Ab Mera Dil Pukara|Aa Ja Re Ab Mera Dil Pukare
 Aaja Re Ab Mera Dil Pukara|Aaja Re Ab Mera Dil Pukara0198
 Aaja Re Pardesi|Aaja Re Pardesi
 Aaja Re Pardesi|Aaja Re Pardesi Mai To Kabse Khadi Is
+Aaja Re Pardesi|Aaja Re Pardesi Madumati
 Aaja Sanam Madhur Chandni Mein|Aaja Sanam Madhur
 Aaja Sanam Madhur Chandni Mein|Aaja Sanam Madhur Chandni Chandni Chandni Chandni Chandni Chandni Chandni Chandni
 Aaja Sanam Madhur Chandni Mein|Aaja Sanam Madhur Chandni Men
@@ -563,6 +564,7 @@ Ab To Hai Tumse Har Khushi Apni|Ab To Hai Tumse Har Khushi Apni
 Ab To Hai Tumse Har Khushi Apni|Ab To Hain Tum Se
 ABCD Hum Saath Saath Hain|Abcd Hum Saath Saath Hain
 Abhi Abhi|Abhi Abhi
+Abhi Kuch Dino Se|Abhi Kucino Se
 Abhi Mujh Mein|Abhi Mujh Mein
 Abhi Mujh Mein|Abhi Mujh Mein Kahin
 Abhi Mujh Mein|Abhi Mujh Mein Abhi Mujh Mein
@@ -654,6 +656,8 @@ Ae Dil Hai Mushkil|Ae Dil Hai Mushkil Female
 Ae Dil Hai Mushkil|Ae Dil Hai Mushkil Jeena Ye Hai Bombay Meri
 Ae Dil Hai Mushkil|Aye Dil Hai Mushkil
 Ae Dil Hai Mushkil|Ae Dil Hai Mushkil Instrumental
+Ae Dil Hai Mushkil|Yeh Hai Bombay Meri Jaan
+Ae Dil Hai Mushkil|Ye Hai Bombay Meri Jaan
 Ae Dil Laya Hai Bahaar|Ae Dil Laya Hai Bahaar
 Ae Dil Laya Hai Bahaar|Ae Dil Laya Hai, Kya Kehna
 Ae Dil Laya Hai Bahaar|Aye Dil Laya Hai Bahaar Kya Kehna
@@ -738,6 +742,7 @@ Ae Zindagi Gale Laga Le|Ay Zindagi Gale Laga Le
 Ae Zindagi Gale Laga Le|Ae Zindagi Gale Aye Zindagi
 Ae Zindagi Gale Laga Le|Aye Zindagi Gale
 Ae Zindagi Gale Laga Le|Aye Zindagi Gale Lagaa Le I
+Ae Zindagi Gale Laga Le|] Aye Zindagi Gale
 Aesis Membrship Audition|Aesis Membership Audition
 Afreen Afreen|Afreen Afreen Coke Studio
 Afsaana Likh Rahi Hoon|Afsana Likh Rahi Hoon
@@ -891,6 +896,7 @@ Akhiyon Ke Jharokhon Se|Akhiyonke Jharokhon Se
 Akhiyon Ke Jharokhon Se|Ankhiyon Ke Jharokho
 Akhiyon Ke Jharokhon Se|0563 Ankhiyon Ke Jharokhon Se
 Akhiyon Ke Jharokhon Se|Akhiyon Ke
+Akhiyon Ke Jharokhon Se|Akhiyon Ke Jharokon Se
 Akhiyon Ko Rehne De|अखियों को रहने दे, अखियों के आस पास
 Akhiyon Se Goli Maare|Ankhiyon Se Goli Mare
 Akhiyon Se Goli Maare|Ankhiyon Se Goli Mare Dulhe Raja
@@ -1759,6 +1765,7 @@ Chura Lo Na Dil Mera Sanam|Chura Lo Na Dil
 Chura Lo Na Dil Mera Sanam|Churalo Na Dil Chura Lo
 Chura Lo Na Dil Mera Sanam|Churalo Na Dil Mera
 Crazy Kiya Re|Crazy Kiya Re
+Daddy Cool|Daddy Cool
 Dafli Wale|Dafli Wale Dafli Baja
 Dagabaaz Re|Dagabaaz Re
 Dagabaaz Re|Dagabaaz Re Karaoke Dabangg 2
@@ -2078,6 +2085,7 @@ Dil Ka Bhanwar Kare Pukar|Dil Ka Dil Ka
 Dil Ka Bhanwar Kare Pukar|Hil Ka Bhawar Kare Pukaar Bhanwar
 Dil Ka Diya Jala Ke Gaya|Dil Ka Diya Jala Ke Gaya
 Dil Ka Jo Haal Hai|Dil Ka Jo Haal Hai
+Dil Ka Jo Haal Hai|Dil Ka Jo Haal Dil Ka Jo Haal Hai
 Dil Ka Khilona Hai Toot Gaya|Dil Ka Khilona Hai Toot Gaya
 Dil Ka Kya Kare Saheb|Dil Ka Kya Kare Saheb
 Dil Ka Rishta|Dil Ka Rishta
@@ -2218,6 +2226,7 @@ Dil Se Re|Dil Se Re New
 Dil Tadap Tadap Ke|Dil Tadap Tadap Ke
 Dil Tadap Tadap Ke|Dil Tadap Tadap Ke Keh Raha Hai
 Dil Tadap Tadap Ke|0888 Dil Tadap Tadap Ke
+Dil Tera Aashiq|Dil Tera Aashiq Title Song
 Dil Tera Deewana Hai Sanam|Dil Tera Deewana Hai Sanam
 Dil Tera Deewana Hai Sanam|Dil Tera Diwana Hai Sanam
 Dil To Baccha Hai Ji|Dil To Baccha Hai Ji
@@ -2513,6 +2522,7 @@ Eli Re Eli|Eli Re Eli
 Every Breath You Take|Every Breath You Take
 Everything I Do|Everything I Do
 Falak Tak Chal Saath Mere|Falak Tak Chal Saath Mere
+Falak Tak Chal Saath Mere|Falak Tak Chal Saath Mere %
 Faza Bhi Hai|Faza Bhi Hai
 Faza Bhi Hai|Faza Bhi Hai Jawan Jawan
 Faza Bhi Hai|Faza Bhi Hai Jawan Jawa Male Scale
@@ -2743,6 +2753,7 @@ Hai Apna Dil To Awaara|Hai Apna Dilhaiapnadiltoawara
 Hai Apna Dil To Awaara|Hai Apna Dil Toh Aawara Solva Saal
 Hai Apna Dil To Awaara|Hai Apna Dil To Awara,Naa Jane
 Hai Apna Dil To Awaara|Hai Apana Dil
+Hai Apna Dil To Awaara|Hai Apna Dil Haiapnadil
 Halki Si Kasak Masak|Halki Si Kasak Masak
 Hamesha Tumko Chaaha|Hamesha Tumko Chaha
 Hamesha Tumko Chaaha|Humesha Tumko Chaha
@@ -2797,6 +2808,7 @@ Hazaar Raahein|Hazar Rahein Mud Ke Dekhi
 Hazaar Raahein|Hazar Rahen
 Hazaar Raahein|Hazaar Rahein Mud Ke Dekhi
 Hazaar Raahein|Hazaar Raahein, Mud Ke Dekhi
+Hazaar Raahein|Hazar Raahein Hazaar Singalong
 Heer|Heer
 Heeriye|Heeriye
 Hello|Hello
@@ -3424,6 +3436,7 @@ Jaati Hoon Main|Jati Hoon Jaati Hoon
 Jaati Hoon Main|Jaati Hun Main
 Jaati Hoon Main|Jaati Hu Mai _Saagar__
 Jaati Hoon Main|Jaati Hu Main
+Jaati Hoon Main|Jaati Hoon Main Song
 Jaaun Kahaan Bata E Dil|Jaaun Kahaan Bataye Dil
 Jaaun Kahaan Bata E Dil|Jaaun Kahan Bataye Dil Duniya Badi Hai
 Jaaun Kahaan Bata E Dil|Jaoon Kahan Bata Ae Dil
@@ -3719,6 +3732,7 @@ Jungle Hai Aadhi Raat Hai|Orijungle Hai Aadhi Raat Hai
 Jungle Hai Aadhi Raat Hai|Jungle Hai Aadhi Raat Hai Lagne
 Jungle Hai Aadhi Raat Hai|Children Mix Jungle Hai Aadhi Raat Hai
 Jungle Hai Aadhi Raat Hai|Orijungle Hai Aadhi Raat Hai %
+Jungle Hai Aadhi Raat Hai|Jungle Hai Aadhi Raat Hai %
 Ka Karoon Sajni Aaye Na Baalam|Ka Karoon Sajni Aaye Na Balam
 Ka Karoon Sajni Aaye Na Baalam|838Ka Karu Sajni
 Kaafi Hai Na|Kaafi Hai Na Musafir Cafe
@@ -3928,6 +3942,7 @@ Kal Ho Na Ho|Har Ghadi Badal
 Kal Ki Haseen Mulaaqaat|Kal Ki Haseen Mulaqat
 Kal Ki Haseen Mulaaqaat|Kal Ki Haseen Mulaqat Ke Liye
 Kal Ki Haseen Mulaaqaat|Kal Ki Haseen
+Kal Ki Haseen Mulaaqaat|Kal Ki Haseen Mulaqat Ke Liye:
 Kal Nau Baje|Kal Nau Baje
 Kal Raat Zindagi Se Mulakaat|Kal Raat Zindagi Se Mulakaat
 Kalank Title|Kalank Title
@@ -3947,6 +3962,7 @@ Kambakth Ishq|Kambakht Is Ptkk
 Kambakth Ishq|Kambakht Is Hai Joshiva
 Kamli Kamli|Kamli Kamli
 Kamli Kamli|Kamli Kamli Dhoom 3 Karaok
+Kamli Kamli|Kamli
 Kanha Maane Na|Kanha Maane Na
 Kanha Maane Na|Kanha Mane Na
 Kanha Maane Na|Kanha
@@ -4238,6 +4254,7 @@ Koi Mil Gaya|Koi Mil Gaya Koi Mil
 Koi Mil Gaya|Koi Mil Gaya ,Wd One Paragraph
 Koi Mil Gaya|Koimilgayameradilgayakkhth
 Koi Mil Gaya|Koyi Mil Gaya
+Koi Mil Gaya|(Koi Mil Gaya
 Koi Phool Kahin Na Khila|Koi Phool Kahin Na Khila
 Koi Sone Ke Dil Wala|Koi Sone Ke Dil Wala
 Koi Yeh Kaise Bataye|Koi Yeh Kaise Bataye Ke Woh Tunha Kyun Hai
@@ -4595,6 +4612,7 @@ Main Na Bhoolunga|Mai Na Bhulunga Mai Na Bhulungi
 Main Na Bhoolunga|Mai Na Bhoolunga
 Main Na Bhoolunga|Main Na Bhulunga
 Main Na Bhoolunga|Mai Na Bhuloonga
+Main Nigaahen Tere Chehre Se|Main Nigahen Tere Chehre Se
 Main Pal Do Pal Ka Shayar Hoon|Main Pal Do Pal Ka
 Main Pal Do Pal Ka Shayar Hoon|Main Pal Do Pal Ka Shair Hoon
 Main Pal Do Pal Ka Shayar Hoon|Main Pal Do Pal Ka Shayar Hoon
@@ -4991,6 +5009,7 @@ Meri Neend Jaane Lagi Hai|Meri Neend Jaane Lagi Hai
 Meri Neend Jaane Lagi Hai|Meri Neend Jane Lagi Hai
 Meri Neend Jaane Lagi Hai|Meri Nind Jane Lagi Hai
 Meri Neendon Mein Tum|Meri Neendon Mein Tum
+Meri Neendon Mein Tum|Meri Nindon Mei Tum
 Meri Saanson Mein Basa Hai|Meri Saanson Mein
 Meri Saanson Mein Basa Hai|Merisaanson Mein
 Meri Saanson Mein Basa Hai|Meri Sanson Mein
@@ -5023,6 +5042,7 @@ Milne Hai Mujhse Aayi|Milne Hai Mujhse Aayi
 Milo Na Tum To Hum Ghabraye|Milo Na Tum To Hum Ghabraye
 Milo Na Tum To Hum Ghabraye|Milo Na Tum
 Milte Hi Aankhen Dil Hua|Milte Hi Aankhen Dil Hua
+Milte Hi Aankhen Dil Hua|Milte Hi Ankhen Dil Hua Diwana
 Milti Hai Zindagi Mein Mohabbat|Milti Hai Zindagi Mein Mohabbat
 Mitwa|Mitwa
 Moh Moh Ke Dhaage|Moh Moh Ke Dhaage
@@ -5099,6 +5119,7 @@ Mujhe Raat Din Bas Mujhe Chahti Ho|Mujhe Raat Din Bas
 Mujhe Rang De|Mujhe Rang De
 Mujhe Rang De|𝑴𝒖𝒋h𝒆 𝑹𝒂𝒏𝒈𝒆 D𝒆
 Mujhe Teri Mohabbat|Mujhe Teri Mohabbat
+Mujhe Teri Mohabbat|Mujhe Teri Mohabbat Ka Sahara
 Mujhe Tum Mil Gaye Humdum|Mujhe Tum Mil Gaye Humdum
 Mujhe Tum Nazar Se|Mujhe Tum Nazar Se Gira To Rahe
 Mujhe Tum Nazar Se|Mujhe Tum Nazar Mujhe Tum Nazar
@@ -5255,6 +5276,7 @@ Nahin Ji Nahin|Nahin Ji Nahin
 Nahin Ji Nahin|Jubilee: Nahin Ji Nahin
 Nahin Ji Nahin|Nahin Ji Nahin Ki Dekho Na Jubilee
 Nahin Rakhta Dil Mein|Nahin Rakhta Dil Mein
+Nahin Saamne|Nahi Saamne
 Nahin Yeh Ho Nahin Sakta|Nahin Yeh Ho Nahin Sakta
 Nahin Yeh Ho Nahin Sakta|Nahi Yeh Ho, Nahi Sakta
 Nahin Yeh Ho Nahin Sakta|: Na卄In Ye卄 卄O Na卄In Տakta
@@ -6534,6 +6556,7 @@ Suno Na Suno Na|Suno Na Suno Na
 Suno Na Suno Na|Tum Ne Na Jaana
 Suno Na Suno Na|Suno Na Suno Na Sun Lo Na
 Suno Na Suno Na|Suno Na Suno Na Chalte Chalte
+Suno Na Suno Na|Suno Na
 Sunta Hai Mera Khuda|Sunta Hai Mera Khuda
 Suraj Hua Maddham|`Suraj Hua Madham
 Suraj Hua Maddham|Suraj Hua
@@ -6576,6 +6599,7 @@ Taal Se Taal Mila|Taal Se Taal
 Taal Se Taal Mila|Taal Se Taal Mila
 Taal Se Taal Mila|Tal Se Tal Mila
 Taal Se Taal Mila|Taal Se Taal Mila Taal
+Taal Se Taal Mila|Taal Se Taal Milaa
 Taare Zameen Par|Taare Zameen Par
 Taare Hai Baarati|Taare Hain Baarati
 Taare Hai Baarati|Taare Hai Baarati
@@ -7328,6 +7352,7 @@ Tum Mujhe Yun|Tum Mujhe Yun Mohammed
 Tum Mujhe Yun|Tum Mujhe Yun Mujhe Yun
 Tum Mujhe Yun|Tum Mujhe Yun Mujhe Yun 4 Antras
 Tum Mujhe Yun|Tum Mujhe Yun Mujhe Mujhe Yun
+Tum Mujhe Yun|Tum Mujhe Yoon
 Tum Na Jaane Kis Jahaan Mein Kho Gaye|Tum Na Jane Kis
 Tum Na Jaane Kis Jahaan Mein Kho Gaye|Tum Na Jaane Kis Jahan Mein
 Tum Na Jaane Kis Jahaan Mein Kho Gaye|Tum Na Jane Kis Jahan Mein
@@ -7441,11 +7466,6 @@ Tumsa Koi Pyaara Koi Masoom|Tumsa Koi Pyara Koi
 Tumsa Koi Pyaara Koi Masoom|Tumsa Koi Pyaara Pyara
 Tumsa Koi Pyaara Koi Masoom|Tumsa Koi Pyara
 Tumsa Koi Pyaara Koi Masoom|Tum Sa Koi Pyara Koi
-Tumsa Nahin Dekha|Yoon To Humne Laakh
-Tumsa Nahin Dekha|Tumsa Nahin Dekha
-Tumsa Nahin Dekha|Yun To Humne Lakh Haseen Dekhe Hain
-Tumsa Nahin Dekha|Yun Toh Humne Lakh Haseen Dekhe Hain
-Tumsa Nahin Dekha|Tumsa Nahi Dekha
 Tumse Achha Kaun Hai|Tum Se Achha Kaun Hai
 Tumse Achha Kaun Hai|Tumse Achcha Kaun Hai
 Tumse Achha Kaun Hai|Tumse Achha Kaun Hai
@@ -7526,6 +7546,7 @@ Vaada Tera Vaada|Vada Tera Vada
 Vaaste|Vaaste
 Vaaste|Vaaste Vaaste
 Vaaste|Vaste
+Vaaste|Vaaste Guitar
 Vida Karo|Vida Karo Amar Singh Chamkila
 Waada Hai Kya|Br Wada Hai Kya
 Waada Karle Saajna|Dsj Wada Kar Le Saajna
@@ -7790,7 +7811,6 @@ Yeh Duniya Waale Puchheinge|Yeuniya Wale Puchheinge Ye Duniya
 Yeh Duniya Waale Puchheinge|Yeuniya Wale
 Yeh Duniya Waale Puchheinge|ये दुनिया वाले पूछेंगे मुलाक़ात हुई क्या
 Yeh Duniya Waale Puchheinge|Yeuniyawale
-Yeh Hai Bombay Meri Jaan|Yeh Hai Bombay Meri Jaan
 Yeh Hai Reshmi Zulfon Ka Andhera|Ye Hai Reshmi Zulfon Ka Andhera
 Yeh Haseen Wadiyan|Ye Haseen Waadiyan
 Yeh Haseen Wadiyan|Ye Haseen Wadiyan
@@ -8074,6 +8094,12 @@ You Are My Sonia|You Are My Soniya
 You Are My Sonia|You Are My Sonia Youaremysonia
 Yun Bheegi Bheegi Si Barsaat|Yun Bheegi Bheegi Si Barsat
 Yun Rootho Na Haseena|Yun Rootho Na Haseena
+Yun To Humne Lakh Haseen|Tumsa Nahin Dekha
+Yun To Humne Lakh Haseen|Yoon To Humne Laakh
+Yun To Humne Lakh Haseen|Tumsa Nahin Dekha
+Yun To Humne Lakh Haseen|Yun To Humne Lakh Haseen Dekhe Hain
+Yun To Humne Lakh Haseen|Yun Toh Humne Lakh Haseen Dekhe Hain
+Yun To Humne Lakh Haseen|Tumsa Nahi Dekha
 Yunhi Tum Mujhse Baat|Yunhi Tum Mujhse Baat Yun Hi
 Yunhi Tum Mujhse Baat|Yuhi Tum Mujhse Baat Karti Ho
 Yunhi Tum Mujhse Baat|Yun Hi Tum Mujhse
