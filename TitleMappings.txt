@@ -382,6 +382,7 @@ Aap Aaye To Khayal E Dil|Aap Aaye To Khayale Dil
 Aap Jaisa Koi|Aap Jaisa Koi
 Aap Jaisa Koi|😋Aap Jaisa Koi
 Aap Jaisa Koi|Aap Jaisa Koi Meri
+Aap Jaisa Koi|New Aap Jaisa Koi An Action Hero
 Aap Jinke Kareeb Hote Hain|Aap Jinke Kareeb Hote Hain
 Aap Ka Aana|Aap Ka Aana Dil Dhadkana
 Aap Ka Aana|Aap Ka Aana Kurukshetra
@@ -870,6 +871,7 @@ Akele Hain To Kya Gam Hai|Akele Haihshtakelehaitokyaghamhai
 Akele Hain To Kya Gam Hai|Akele Hain
 Akele Hain To Kya Gam Hai|Akele Hain Toh Kya Gam Hai
 Akele Hain To Kya Gam Hai|Akele Hain To Kya Gham Hai1695
+Akele Hain To Kya Gam Hai|Akele Hain To Kya Gum Hain
 Akeli Na Bazaar Jaaya Karo|Akeli Na Bazaar Jaya Karo Song
 Akhiyan Milaon Kabhi|Akhiyan Milaon Kabhi
 Akhiyan Milaon Kabhi|Ankhiya Milau kabhi ankhiya churau (clear)
@@ -1234,8 +1236,6 @@ Bhool Gaya Sab Kuch|Bhoolgaya Sab Kucch
 Bhool Gaya Sab Kuch|Bhool Gaya Sab Kuch Bhoolgayasab
 Bhooli Hui Yaadon|Bhooli Hui Yaadon Bhooli Hui Yaadon
 Bhor Bhaye Panghat Pe|Bhor Bhaye Panghat Pe
-Bhumro Bhumro|Bhumro Bhumro Mission Kashmir
-Bhumro Bhumro|Bumbro Bumbro
 Bikhara Ke Zulfein|Bikhara Ke Julfein Chaman Mein Na Jana
 Bikhara Ke Zulfein|Bikhra Ke Zulfein Chaman Mein Na Jana
 Bikhara Ke Zulfein|Bikhara Ke Julfein
@@ -1279,6 +1279,10 @@ Boom Boom|Boom Boom Nazia Hassan 1995
 Boom Boom|Boom Boom Nazia Hassan
 Boom Boom|Dil Bole Boom Boom Retro Dance Mix
 Boom Boom Aaj Ki Raat Raat Baaki|Boom Boom Aaj Ki Raat Raat Baaki
+Bumbro Bumbro|Bhumro Bhumro
+Bumbro Bumbro|Bhumro Bhumro Mission Kashmir
+Bumbro Bumbro|Bumbro Bumbro
+Bumbro Bumbro|Bumbro बुमरो Mission Kashmir
 Cant Help Falling In Love|Can'T Help Falling In Love
 Cant Help Falling In Love|Can't Help Falling In Love
 Cant Help Falling In Love|Cant Help Falling In Love ( + back vocals )
@@ -1766,6 +1770,7 @@ Chura Lo Na Dil Mera Sanam|Churalo Na Dil Chura Lo
 Chura Lo Na Dil Mera Sanam|Churalo Na Dil Mera
 Crazy Kiya Re|Crazy Kiya Re
 Daddy Cool|Daddy Cool
+Daddy Cool|Daddy Cool King
 Dafli Wale|Dafli Wale Dafli Baja
 Dagabaaz Re|Dagabaaz Re
 Dagabaaz Re|Dagabaaz Re Karaoke Dabangg 2
@@ -1867,6 +1872,7 @@ Dekha Hai Pehli Baar|Dekha Hai Pahali Baar
 Dekha Hai Pehli Baar|Dekha Hai Pahli Baar Last Part
 Dekha Hai Teri Aankhon Ko|Dekha Hai Teri Aankhon Ko Aryans
 Dekha Hai Teri Aankhon Mein|Dekha Hai Teri Aankhon Mein
+Dekha Hai Teri Aankhon Mein|Dekha Hai Teri Ankhon Mei : By M D Tyagi
 Dekha Hazaro Dafaa|Dekha Hazaro Dafa
 Dekha Hazaro Dafaa|Dekha Hazaro Dafaa
 Dekha Hazaro Dafaa|Dekha Hazaron Dafa
@@ -2562,6 +2568,7 @@ Gapuchi Gapuchi Gum Gum|Gapuchi Gapuchi Gum
 Gapuchi Gapuchi Gum Gum|Gapoochi Gapoochi Gum
 Gapuchi Gapuchi Gum Gum|Gapoochi Gapoochi Gum Gum
 Gapuchi Gapuchi Gum Gum|1936 Gapoochi Gapoochi Gam Gam
+Gapuchi Gapuchi Gum Gum|Gapoochi Gapoochi Gam Gam
 Gar Tum Bhula Na Doge|Gar Tumm Bhula Na Doge
 Gar Tum Bhula Na Doge|0429 Gar Tum Bhula Na Doge
 Gar Tum Bhula Na Doge|0428 Gar Tum Bhula Na Doge
@@ -2589,6 +2596,7 @@ Gehra Hua|Gehra Hua Dhurandhar
 Gehra Hua|Gehra Hua
 Gehra Hua|Gehra Hua Gehra Hua Gehra Hua Gehra Hua
 Gehra Hua|Gehra Hua Mini
+Gehra Hua|Gehra Hua Rock
 Gerua|Gerua
 Gerua|Gerua Dilwale
 Ghadi Ghadi Mora Dil Dhadke|Ghadi Ghadi Mora Dil Dhadke Kyun
@@ -3044,6 +3052,7 @@ Humko Hamise Chura Lo|Humko Hami Se Chura Lo
 Humko Hamise Chura Lo|Humko Hamise Churalo
 Humko Hamise Chura Lo|Humko Humise Chura Lo Dhumise Humise
 Humko Hamise Chura Lo|Humko Humise Chura Lo Navga
+Humko Hamise Chura Lo|Humko Hamise Churalo Humko Hamise Chura
 Humko Sirf Tumse Pyar Hai|Humko Sirf Tumse Pyar Hai Sirf
 Humko Sirf Tumse Pyar Hai|~ Humko Sirf Tumse Humko
 Humko To Yaara Teri Yaari|Humko To Yaara Teri Yaari
@@ -3204,6 +3213,7 @@ Ja Ja Ja Ja Bewafa|Ja Ja Ja Bewafa
 Ja Ja Ja Ja Bewafa|Ja Ja Ja Ja Bewafa Aar Paar
 Ja Re Ja Re Ud Ja Re Panchhi|Ja Re Ja Re Ud Ja Re Panchhi
 Jaadu Bhari Aankon|Jaadu Bhari Aankon Wali Suno
+Jaadu Bhari Aankon|Jadoo Bhari Aankhon Wali Suno
 Jaadu Hai Nasha Hai|Jaadu Hai Nasha
 Jaadu Hai Nasha Hai|Jaadu Hai Nasha Hai
 Jaadu Hai Nasha Hai|Jaadu Hai Nasha Hai Jaadu Hai Nasha Hai
@@ -4123,6 +4133,7 @@ Khullam Khulla Pyaar|Khullam Khulla Pyaar
 Khullam Khulla Pyaar|Khullam Khulla Pyaar Karen
 Khullam Khulla Pyaar|Khullam Khulla Pyar Karenge
 Khullam Khulla Pyaar|Khullam Khulla Pyaar Karenge Hum Dono
+Khullam Khulla Pyaar|Khullam Khulla Pyaar Karengemusicoolpiyush_
 Khushiyan Aur Gham|Khushiyan Aur Gham
 Khwaab Ho Tum Ya Koi Haqeeqat|Khwab Ho Tum Ya Koi Haqeeqat
 Khwaab Ho Tum Ya Koi Haqeeqat|Khwab Ho Tum Ya
@@ -4432,6 +4443,7 @@ Lakhon Hain Nigahon Mein|Lakhon Hai Nigah Lakhon Hai Nigah
 Lakhon Hain Nigahon Mein|Lakhon Hai Nigah
 Lakhon Hain Nigahon Mein|Lakhon Hai Nigah Mein
 Lakhon Hain Nigahon Mein|Lakho Hai Nigah Mein
+Lakhon Hain Nigahon Mein|Lakhon Hain
 Lambi Judaai|Lambi Judai Hero 1983
 Lambi Judaai|Lambi Judai
 Lamha Lamha|Lamha Lamha
@@ -4861,6 +4873,7 @@ Mera Pyaar Bhi Tu Hai|Mera Pyar Bhi Tu Hai ,Saathi
 Mera Pyaar Bhi Tu Hai|Mera Pyaar Bhi
 Mera Pyaar Bhi Tu Hai|Mera Pyar Bhi
 Mera Pyaar Bhi Tu Hai|2336 Mera Pyar Bhi Tu Hai
+Mera Pyaar Bhi Tu Hai|Mera Pyar Bhi Tu Fanclub
 Mera Pyaar Mujhse Rootha|Mera Pyar Mujhse Rootha
 Mera Sanam Sabse Pyaara Hai|Mera Sanam Sabse Pyara Hai
 Mera Sundar Sapna Beet Gaya|Mera Sundar Sapna Beet Gaya
@@ -5156,6 +5169,7 @@ Musaafir Hoon Yaaron|𝐅u𝐋𝐋 Musaafir Hoon Yaro Parichay
 Musaafir Hoon Yaaron|Musaafir Hoon Yaro Parichay
 Musaafir Hoon Yaaron|Musafir Hoon
 Musaafir Hoon Yaaron|Musafir Hoon Yaaron Song
+Musaafir Hoon Yaaron|Musafir Hoon Y
 Muskaanein Jhooti Hai|Muskaanein Jhooti Hai
 Muskuraane Ki Wajah Tum Ho|Muskurane Ki Wajah Tum Ho
 Musu Musu Hasi|Musu Musu Hasi
@@ -5441,6 +5455,7 @@ O Mere Shaahe Khubaan|O Mere Shahe
 O Mere Sona Re|O Mere Sona Re
 O Mere Sona Re|O Mere Sona Re Sona
 O Mere Sona Re|O Mere Sona Re Teesri Manzil
+O Mere Sona Re|O Mere Omeresonare Omeresonare
 O Meri Jaan Ab Nahi Rehna|O Meri Jaan Ab Nahi Rehna
 O Meri Mehbooba|O Meri Mehbooba
 O Meri Soni Mere|O Meri Soni Meri Tamanna
@@ -5488,6 +5503,7 @@ O Yaara Tu Pyaaron Se Hai Pyaara|O Yaara Tu Pyaron Se Hai Pyara
 Odh Li Chunariya|Odh Ii Chunariya
 Odh Li Chunariya|Odh Li Chunariya
 Odh Li Chunariya|Odh Le Chunariya Tere Naam Ki
+Odh Li Chunariya|Odh Li Chunariya Tere Naam Ki
 Oh My Darling Clementine|Oh My Darling, Clementine
 Oh My Darling What To Do|Oh My Darling
 Oh My Darling What To Do|My Darling
@@ -5672,6 +5688,7 @@ Phir Chhidi Raat|Phir Chidi Raat Baat Phoolon Ki
 Phir Chhidi Raat|Phir Chidi Raat
 Phir Chhidi Raat|Phir Chidi Raat Baat
 Phir Chhidi Raat|Phir Chidi Raat Phirchhidiraat
+Phir Miloge Kabhi|Phir Miloge Kabhi Is Baat Ka Wada Karlo
 Phir Se Dhurandhar 2|Phir Se Dhurandhar 2 The Revenge
 Phool Gendwa Na Maaro|Phool Gendwa Na Maaro
 Phool Kali Chaand Sitare|Phool Kali Chand Sitare
@@ -6140,6 +6157,7 @@ Rukh Se Zara Naqaab Utha|Rukh Se Zara Naqaab Utha Do
 Rukh Se Zara Naqaab Utha|Rukh Se Zara Naqaab
 Ruki Ruki Thi Zindagi|Ruki Ruki Thi Zindagi
 Ruki Ruki Thi Zindagi|~Ruki Ruki Thi Zindagi
+Ruki Ruki Thi Zindagi|Ruki Ruki
 Rula Ke Gaya Sapna Mera|Rula Ke Gaya Sapna Mera
 Rula Ke Gaya Sapna Mera|Rula Ke Gaya Sapna Merarula Ke Gaya
 Rut Hai Milan Ki Sathi Mere Aa Re|Rut Hai Milan Ki Sathi Mere Aa Re
@@ -6355,6 +6373,7 @@ Satyam Shivam Sundaram|Satyam Shivam Sundaram 1978
 Sau Aasmaan|Sau Asmaan
 Sau Aasmaan|Sau Aasmaan
 Sau Aasmaan|Sau Aasman Baar Baar Dekho
+Sau Bar Janam Lenge|Sau Bar Janam Lenge
 Sau Dard Hai|Sau Dard Hai
 Sau Saal Pehle|100 Saal Pahele
 Sau Saal Pehle|Sau Saal Pehle
@@ -6428,6 +6447,7 @@ Silsila Ye Chaahat Ka|Silsila Ye Chahat Ka Devdas
 Silsila Ye Chaahat Ka|Silsila Ye Chahat
 Simti Hui Ye Ghadiyaan|Simti Hui Ye Ghadiyaan
 Simti Hui Ye Ghadiyaan|Navgadigital Simti Hui Ye Ghadiyaan
+Sindoor Se|Sindoor Se
 Sitaare Ikkis|Sitaare Ikkis
 Sitaron Ki Mehfil|Sitaron Ki Mehfil
 Soch Na Sake / Sab Tera|Soch Na / Sab Tera
@@ -6883,6 +6903,7 @@ Teri Mohabbat Ne|Teri Mohabbat Ne
 Teri Mohabbat Ne|Teri Mohabbat Ne Dil Teri
 Teri Ore|Teri Ore
 Teri Ore|Teri Ore Singh Is Kinng
+Teri Ore|Teri Ore Singh Is Kinng %
 Teri Pyari Pyari Soorat Ko|Teri Pyari Pyari Soorat Ko
 Teri Pyari Pyari Soorat Ko|Teri Pyari Pyari Surat Ko
 Teri Pyari Pyari Soorat Ko|Teri Pyari Pyari Surat Ko Kisi Ki Najar
@@ -6946,6 +6967,7 @@ Thodi Der Aur Thehar Ja|Tu Thodi Der Aur Theher Jahalf Girlfriend
 Thodi Si Beqaraari|Thodi Se Beqarari
 Thodi Si Jo Pi Li Hai|Thodi Si Jo Pi Li Hai
 Thodi Si Jo Pi Li Hai|Thodi Si Jo Pi Li Hain
+Thodi Si Zameen|Thodi Si Zameen
 Tim Tim Tim Taaron Ke Deep Jale|Tim Tim Tim Taron Ke Deep Jale
 Time After Time|Time After Time
 Tip Tip Barsa Paani|Tip Tip Barsa Paani
@@ -7854,6 +7876,7 @@ Yeh Jeevan Hai|Yeh Jeevan Hai, Iss Jeevan Ka Yahi Hai
 Yeh Jeevan Hai|Yeh Jeevan
 Yeh Jeevan Hai|Iss Jeevan Ka
 Yeh Jeevan Hai|Ye Jeevan Hai Is Jevaan Ka
+Yeh Jeevan Hai|Ye Jeevan Jeewan Hai Piya Ka Ghar
 Yeh Jism Hai To Kya|Ye Jism Hai To Kya
 Yeh Jo Mohabbat Hai|Ye Jo Mohabbat Hai
 Yeh Jo Mohabbat Hai|Ye Jo Mohabbat Kati Patang
